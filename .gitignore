@@ -1,0 +1,32 @@
+# Master .gitignore for Automated Ecosystem Content Engine
+
+# Dependencies
+node_modules/
+backend/node_modules/
+frontend/node_modules/
+
+# Environment Variables
+.env
+backend/.env
+
+# Local database or temporary files
+mongodb.zip
+data/
+*.db
+
+# Build outputs
+frontend/dist/
+backend/dist/
+build/
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# System Files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
